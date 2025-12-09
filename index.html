@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Presente para Hailine — Login</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="header">
+  <div class="brand"><div class="logo">❤️</div><div><div class="header-name small">Para: Hailine</div><div class="small">Com amor, seu namorado</div></div></div>
+  <nav class="nav"><a href="#" data-link="home">Home</a><a href="#" data-link="gallery">Galeria</a><a href="#" data-link="timeline">Linha do tempo</a><a href="#" data-link="messages">Textos</a></nav>
+</div>
+
+<div class="hearts-root" aria-hidden="true"></div>
+
+<main class="container">
+  <section class="login-wrap card" data-page="login">
+    <div class="login-card">
+      <h1 class="title">Um presente pra você</h1>
+      <p class="subtitle">Digite seu nome e sua data de nascimento para entrar.</p>
+      <form id="login-form">
+        <input id="name" placeholder="Seu nome" style="width:100%;padding:12px;border-radius:10px;border:0;margin-top:12px;background:rgba(255,255,255,0.9);color:#111" required />
+        <input id="dob" placeholder="DD/MM/AAAA" style="width:100%;padding:12px;border-radius:10px;border:0;margin-top:12px;background:rgba(255,255,255,0.9);color:#111" required />
+        <div style="margin-top:12px"><button class="btn btn-white" style="width:100%">Entrar</button></div>
+      </form>
+      <p class="small" style="margin-top:12px">Dica: use o primeiro nome e a data 13/12/2010 ✨</p>
+    </div>
+  </section>
+
+  <section class="hero card" data-page="home" style="display:none">
+    <h2 id="birthday-title" class="title animate-breathe">Feliz Aniversário, Hailine!</h2>
+    <p class="subtitle">Você ilumina meus dias só por existir. Obrigado por ser meu amor, minha alegria e minha melhor escolha.</p>
+    <div style="margin-top:18px">
+      <a class="btn btn-white" href="#" data-link="gallery">Ver Galeria</a>
+      <a class="btn btn-outline" href="#" data-link="timeline" style="margin-left:12px">Ver Linha do Tempo</a>
+      <a class="btn" style="margin-left:12px;background:linear-gradient(90deg,var(--red),var(--pink));" href="#" data-link="messages">Ler Mensagens</a>
+    </div>
+    <p class="small" style="margin-top:18px">Apelidos carinhosos: Vida · Beh · Momozinha</p>
+  </section>
+
+  <section class="card" data-page="gallery" style="display:none">
+    <h2 style="margin-top:6px">Galeria</h2>
+    <p class="small">Álbuns organizados por temas — clique em uma foto para ampliar.</p>
+
+    <div class="album">
+      <h3>Nós Dois</h3>
+      <div class="gallery-grid">
+        <figure class="figure"><img src="https://i.ibb.co/nq0tHBk4/1759280246797.jpg" data-caption="A gente fica lindo juntinho!" alt=""><div class="figcap">A gente fica lindo juntinho!</div></figure>
+      </div>
+    </div>
+
+    <div class="album">
+      <h3>Simplesmente Meu Amor</h3>
+      <div class="gallery-grid">
+        <figure class="figure"><img src="https://i.ibb.co/gbp52PD5/IMG-20250716-202925-035.jpg" data-caption="Você é perfeita do jeitinho que é." alt=""><div class="figcap">Você é perfeita do jeitinho que é.</div></figure>
+        <figure class="figure"><img src="https://i.ibb.co/W4GWLfJT/IMG-20251109-005512-890.jpg" data-caption="Sempre tão linda." alt=""><div class="figcap">Sempre tão linda.</div></figure>
+        <figure class="figure"><img src="https://i.ibb.co/1Y1T1bGb/IMG-20251113-204804-296.jpg" data-caption="Você sempre me encanta." alt=""><div class="figcap">Você sempre me encanta.</div></figure>
+        <figure class="figure"><img src="https://i.ibb.co/8LpDKLKV/IMG-20251028-210346-984.jpg" data-caption="Sua beleza me deixa sem palavras." alt=""><div class="figcap">Sua beleza me deixa sem palavras.</div></figure>
+      </div>
+    </div>
+
+    <div class="album">
+      <h3>Sua Fofura</h3>
+      <div class="gallery-grid">
+        <figure class="figure"><img src="https://i.ibb.co/kgV7kHLS/IMG-20250823-230446-629.jpg" data-caption="Eu amo a sua fofura." alt=""><div class="figcap">Eu amo a sua fofura.</div></figure>
+        <figure class="figure"><img src="https://i.ibb.co/rKVyJRKR/IMG-20251028-210435-277.jpg" data-caption="Você é cheia de alegria e energia." alt=""><div class="figcap">Você é cheia de alegria e energia.</div></figure>
+      </div>
+    </div>
+
+    <div class="album">
+      <h3>Seus Olhos</h3>
+      <div class="gallery-grid">
+        <figure class="figure"><img src="https://i.ibb.co/DDCyJ4ZH/IMG-20250716-202817-818.jpg" data-caption="Um brilho contagiante." alt=""><div class="figcap">Um brilho contagiante.</div></figure>
+        <figure class="figure"><img src="https://i.ibb.co/NgsL6GD4/IMG-20251015-192932-957.jpg" data-caption="Seus olhos têm uma luz única." alt=""><div class="figcap">Seus olhos têm uma luz única.</div></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="card" data-page="timeline" style="display:none">
+    <h2>Nossa Linha do Tempo</h2>
+    <p class="small">Momentos que guardamos com carinho</p>
+    <div class="timeline" style="margin-top:18px">
+      <div class="timeline-item"><div class="dot">1</div><div><strong>13/07/2024 — Pedi ela em namoro</strong><div class="small">O dia em que pedi ela em namoro</div></div></div>
+      <div class="timeline-item"><div class="dot">2</div><div><strong>14/07/2024 — Ela aceitou</strong><div class="small">O dia em que ela disse sim e tudo começou de verdade</div></div></div>
+      <div class="timeline-item"><div class="dot">3</div><div><strong>23/07/2024 — Nosso primeiro beijo</strong><div class="small">Nosso primeiro beijo</div></div></div>
+      <div class="timeline-item"><div class="dot">4</div><div><strong>14/12 — Aniversário dela</strong><div class="small">Aniversário da minha princesa</div></div></div>
+      <div class="timeline-item"><div class="dot">5</div><div><strong>07/01 — Meu aniversário</strong><div class="small">Meu aniversário</div></div></div>
+    </div>
+  </section>
+
+  <section class="card messages" data-page="messages" style="display:none">
+    <h2>Textos & Declarações</h2>
+    <div class="messages-list" style="margin-top:12px">
+      <div class="msg">Minha vida, cada vez que penso em você, sinto meu coração aquecer de um jeito que nenhuma palavra consegue explicar. Você é a razão do meu sorriso diário, a luz que deixa tudo mais bonito e a certeza mais doce que já tive na vida.</div>
+      <div class="msg">Obrigada por existir, por ser tão maravilhosa e por fazer meus dias se tornarem muito mais leves só por estar ao meu lado, mesmo de longe. Você é o tipo de pessoa que deixa qualquer mundo mais bonito, qualquer momento mais especial.</div>
+      <div class="msg">Quando olho para você, vejo futuro, carinho, cuidado e tudo aquilo que sempre sonhei viver. Com você, tudo fica mais fácil, mais gostoso, mais cheio de sentido. Você é meu amor, meu destino, meu presente mais precioso.</div>
+      <div class="msg">Eu te amo de um jeito que ultrapassa qualquer explicação. É amor que cresce, que se renova, que pulsa, que abraça, que acalma e que transforma. Você me faz querer ser melhor todos os dias.</div>
+      <div class="msg">Cada mensagem tua ilumina meu dia. Cada risada tua acende algo lindo dentro de mim. Cada pequena lembrança tua me lembra o quanto sou sortudo por te ter.</div>
+      <div class="msg">Se eu pudesse descrever você em poucas palavras, escolheria: encanto, doçura, força, beleza e magia. Porque, de verdade, você tem uma magia própria. Uma forma única de tocar minha alma.</div>
+      <div class="msg">Meu amor, você é minha inspiração. Tudo o que faço, tudo que sonho, de alguma forma tem você no meio. Seus olhos me dão paz, sua voz me acalma, sua presença me completa.</div>
+      <div class="msg">Prometo te amar com cuidado, com carinho, com verdade. Prometo estar contigo nos sorrisos e nos dias mais difíceis. Prometo te apoiar em cada sonho e te lembrar, sempre, do quanto você é incrível.</div>
+      <div class="msg">Você é meu lugar seguro, meu abraço favorito e minha certeza mais bonita. Obrigado por ser exatamente quem você é — perfeita do jeitinho que é.</div>
+      <div class="msg">E saiba: cada momento ao seu lado, mesmo que simples, se torna inesquecível. Porque com você, amor, tudo é magia, tudo é luz, tudo é amor.</div>
+    </div>
+  </section>
+
+  <div style="height:40px"></div>
+  <div class="footer card">Feito com carinho 💌</div>
+</main>
+
+<!-- Lightbox -->
+<div id="lightbox" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.8);align-items:center;justify-content:center;padding:20px;z-index:200">
+  <div style="max-width:900px;width:100%;background:transparent">
+    <img src="" alt="" style="width:100%;border-radius:12px;display:block;max-height:80vh;object-fit:contain" />
+    <div class="cap" style="color:var(--white);margin-top:8px;text-align:center"></div>
+    <div style="text-align:center;margin-top:8px"><button class="btn btn-outline close">Fechar</button></div>
+  </div>
+</div>
+
+<script src="scripts.js"></script>
+</body>
+</html>
